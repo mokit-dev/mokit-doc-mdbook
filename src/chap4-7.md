@@ -232,7 +232,17 @@ Second-order algebraic diagrammatic construction method.
 
 The SOS-ADC(2) and SCS-ADC(2) variants are also supported. The IP-ADC(2) and EA-ADC(2) methods for IP/EA calculations are also supported.
 
-Please read related keyword [ADC_prog](./chap4-8.md#484-adc_prog).
+Please read the related keyword [ADC_prog](./chap4-8.md#484-adc_prog).
+
+| feature | keywords | supported programs |
+| --- | --- | --- |
+| ADC(2) energy | mokit{} | MRCC/Turbomole/QChem/ORCA/PSI4/PySCF |
+| ADC(2)-x energy | mokit{} | QChem/PySCF/PSI4 |
+| SOS-ADC(2) energy | mokit{} | MRCC/Turbomole/QChem |
+| SOS-ADC(2)-x energy | mokit{} | QChem |
+| SCS-ADC(2) energy | mokit{} | MRCC/Turbomole |
+| IP-ADC(2) energy | mokit{} | PySCF/QChem |
+| EA-ADC(2) energy | mokit{} | PySCF/QChem |
 
 RI-ADC(2) for electronic excited states
 ```
@@ -298,6 +308,12 @@ H         0.00000000     0.78397600    -0.49205200
 Third-order algebraic diagrammatic construction method.
 
 Please read related keyword [ADC_prog](./chap4-8.md#484-adc_prog).
+
+| feature | keywords | supported programs |
+| --- | --- | --- |
+| ADC(3) energy | mokit{} | QChem/PSI4/PySCF |
+| IP-ADC(3) energy | mokit{} | PySCF/QChem |
+| EA-ADC(3) energy | mokit{} | PySCF/QChem |
 
 RI-ADC(3) for electronic excited states
 ```
